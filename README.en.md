@@ -1,6 +1,6 @@
 # 2028 Ladder (Escada 2028)
 
-[![Escada 2028](guia/assets/banner-en.jpg)](https://inematds.github.io/futuro2028/guia/en/)
+[![Escada 2028](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You want to reach 2028 on the side of those who direct AI, not those who were re
 
 ## 📖 Guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/futuro2028/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-futuro2028/guia/en/**
 
 🎬 Video (in Portuguese): https://www.youtube.com/shorts/uGqQoUf0fu4
 
@@ -19,7 +19,7 @@ Full guide (landing page + step by step): **https://inematds.github.io/futuro202
 Open Claude, ChatGPT or Gemini (website or app), start a new chat and paste:
 
 ```
-Read the Escada 2028: https://github.com/inematds/futuro2028/blob/main/ESCADA.en.md
+Read the Escada 2028: https://github.com/linnoff88-dev/arckhe-futuro2028/blob/main/ESCADA.en.md
 These are the 5 steps of automation (AL1 manual, AL2 assisted, AL3 AI does it and I approve, AL4 I only check, AL5 AI takes care of it and calls me).
 
 1. First of all, ask me what I do and what the 10 tasks are that take up most of my week, with the hours for each one.
@@ -33,13 +33,13 @@ Answer in English.
 
 If your AI doesn't open links, open [ESCADA.en.md](ESCADA.en.md), copy the text and paste it into the chat along with the request.
 
-**Just want to understand, without doing anything?** Read the five steps in the [guide](https://inematds.github.io/futuro2028/guia/en/).
-**Where to download?** There's nothing to install: the kit is the text of the steps. The repository is https://github.com/inematds/futuro2028.
+**Just want to understand, without doing anything?** Read the five steps in the [guide](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/en/).
+**Where to download?** There's nothing to install: the kit is the text of the steps. The repository is https://github.com/linnoff88-dev/arckhe-futuro2028.
 
 ## Goes well with
 
-- [Relógio 2027](https://github.com/inematds/relogio-2027/blob/main/README.en.md): measures your ladder in hours per week, with a script and a projection up to step 5. There, steps 3 and 4 are called "AI collaborates" and "AI leads and you review".
-- [Placar 2027](https://github.com/inematds/placar-ia-2027/blob/main/README.en.md): the 10 AI predictions for 2027, with the signal to watch and the date to check each one.
+- [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027/blob/main/README.en.md): measures your ladder in hours per week, with a script and a projection up to step 5. There, steps 3 and 4 are called "AI collaborates" and "AI leads and you review".
+- [Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027/blob/main/README.en.md): the 10 AI predictions for 2027, with the signal to watch and the date to check each one.
 
 ---
 
@@ -69,12 +69,12 @@ Who does it: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`
 2. 🧠 The facts are checked, and only they go into the narration, on screen and into the guide (`ESCADA.md`).
 3. ⚙️ `arte/gera-escada.sh pt arte/escada-pt-916.png 9:16` (and `16:9` in pt/en/es) rebuilds the ladder banner; the image is checked by eye before use.
 4. ⚙️ `arte/gera-fotos.sh` and the guide skill's `gerar-banner.sh` generate the guide's photos and banners.
-5. 🧠 The guide is written in PT; 🤖 `inema-traduz` makes the `guia/en/` and `guia/es/` versions and the READMEs.
+5. 🧠 The guide is written in PT; 🤖 `arckhe-traduz` makes the `guia/en/` and `guia/es/` versions and the READMEs.
 6. 🤖 An independent reviewer reads the guide as a layperson; the score is recorded in `revisor-nota.py`.
-7. 🧠 `git push` (author inematds); ⚙️ GitHub Actions publishes Pages.
-8. 🧠 The `atualiza-portal` skill puts the card on inema.club (PT, EN, ES).
+7. 🧠 `git push` (author linnoff88-dev); ⚙️ GitHub Actions publishes Pages.
+8. 🧠 The `atualiza-portal` skill puts the card on https://linnoff88-dev.github.io/arckhe-futuro2028 (PT, EN, ES).
 9. ⚙️ The Shorts go through the x3 queue (`yt-pub-x3 enviar … --canal livesN`); 🤖 when one goes out, the link is added to the guide's Videos section.
 
 ## License
 
-MIT. Free at [inema.club](https://inema.club), right on the web.
+MIT. Free at [https://linnoff88-dev.github.io/arckhe-futuro2028](https://linnoff88-dev.github.io/arckhe-futuro2028), right on the web.

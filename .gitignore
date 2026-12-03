@@ -1,4 +1,4 @@
 arte/*.log
 guia/assets/*.codex.log
-arte/*.png
+arte/# *.png
 guia/assets/hero.png

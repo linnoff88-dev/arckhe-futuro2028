@@ -1,6 +1,6 @@
 # Escada 2028
 
-[![Escada 2028](guia/assets/banner.jpg)](https://inematds.github.io/futuro2028/guia/)
+[![Escada 2028](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Você quer chegar a 2028 do lado de quem comanda a IA, não de quem foi trocado 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/futuro2028/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-futuro2028/guia/**
 
 🎬 Vídeo: https://www.youtube.com/shorts/uGqQoUf0fu4
 
@@ -19,7 +19,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/futuro2028
 Abra o Claude, o ChatGPT ou o Gemini (site ou aplicativo), numa conversa nova, e cole:
 
 ```
-Leia a Escada 2028: https://github.com/inematds/futuro2028/blob/main/ESCADA.md
+Leia a Escada 2028: https://github.com/linnoff88-dev/arckhe-futuro2028/blob/main/ESCADA.md
 São os 5 degraus da automação (AL1 manual, AL2 assistido, AL3 a IA faz e eu aprovo, AL4 eu só confiro, AL5 a IA cuida e me chama).
 
 1. Antes de tudo, me pergunte o que eu faço e quais são as 10 tarefas que mais tomam a minha semana, com as horas de cada uma.
@@ -32,13 +32,13 @@ Use linguagem simples. Não trate previsão como fato e não invente número: us
 
 Se a sua IA não abrir links, abra o [ESCADA.md](ESCADA.md), copie o texto e cole na conversa junto com o pedido.
 
-**Quer só entender, sem fazer nada?** Leia os cinco degraus no [guia](https://inematds.github.io/futuro2028/guia/).
-**Onde baixar?** Não há o que instalar: o kit é o texto dos degraus. O repositório é https://github.com/inematds/futuro2028.
+**Quer só entender, sem fazer nada?** Leia os cinco degraus no [guia](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/).
+**Onde baixar?** Não há o que instalar: o kit é o texto dos degraus. O repositório é https://github.com/linnoff88-dev/arckhe-futuro2028.
 
 ## Combina com
 
-- [Relógio 2027](https://github.com/inematds/relogio-2027): mede a sua escada em horas por semana, com script e projeção até o degrau 5. Lá os degraus 3 e 4 se chamam "a IA colabora" e "a IA lidera e você revisa".
-- [Placar 2027](https://github.com/inematds/placar-ia-2027): as 10 previsões de IA para 2027, com o sinal e a data de conferir cada uma.
+- [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027): mede a sua escada em horas por semana, com script e projeção até o degrau 5. Lá os degraus 3 e 4 se chamam "a IA colabora" e "a IA lidera e você revisa".
+- [Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027): as 10 previsões de IA para 2027, com o sinal e a data de conferir cada uma.
 
 ---
 
@@ -68,12 +68,12 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p`
 2. 🧠 Os fatos são conferidos e só eles entram na fala, na tela e no guia (`ESCADA.md`).
 3. ⚙️ `arte/gera-escada.sh pt arte/escada-pt-916.png 9:16` (e `16:9` em pt/en/es) refaz o banner da escada; a imagem é conferida a olho antes de usar.
 4. ⚙️ `arte/gera-fotos.sh` e o `gerar-banner.sh` da skill do guia geram as fotos e os banners do guia.
-5. 🧠 O guia é escrito em PT; 🤖 `inema-traduz` faz as versões `guia/en/` e `guia/es/` e os READMEs.
+5. 🧠 O guia é escrito em PT; 🤖 `arckhe-traduz` faz as versões `guia/en/` e `guia/es/` e os READMEs.
 6. 🤖 Um revisor independente lê o guia como leigo; a nota fica no `revisor-nota.py`.
-7. 🧠 `git push` (autor inematds); ⚙️ o GitHub Actions publica o Pages.
-8. 🧠 A skill `atualiza-portal` põe o card no inema.club (PT, EN, ES).
+7. 🧠 `git push` (autor linnoff88-dev); ⚙️ o GitHub Actions publica o Pages.
+8. 🧠 A skill `atualiza-portal` põe o card no https://linnoff88-dev.github.io/arckhe-futuro2028 (PT, EN, ES).
 9. ⚙️ Os Shorts vão pela fila do x3 (`yt-pub-x3 enviar … --canal livesN`); 🤖 quando um sai, o link entra na seção Vídeos do guia.
 
 ## Licença
 
-MIT. Grátis no [inema.club](https://inema.club), direto na internet.
+MIT. Grátis no [https://linnoff88-dev.github.io/arckhe-futuro2028](https://linnoff88-dev.github.io/arckhe-futuro2028), direto na internet.

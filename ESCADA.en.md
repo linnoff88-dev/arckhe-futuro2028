@@ -19,7 +19,7 @@ which one a task is on, and what to do to move up a step. "AL" stands for *autom
 How to recognize a task's step: ask **who starts it** (you or AI), **who does most of it**
 (you or AI) and **when you come in** (at every move, only to approve, only to check, or only if it calls you).
 
-In [Relógio 2027](https://github.com/inematds/relogio-2027) (in Portuguese) the same five steps have similar names
+In [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027) (in Portuguese) the same five steps have similar names
 (AL3 "AI collaborates", AL4 "AI leads and you review", AL5 "fully automatic"). There you measure your ladder
 in hours per week, with a script.
 
@@ -54,4 +54,4 @@ in hours per week, with a script.
   Project report of 11/10/2026, as used in Relógio 2027; they were not independently verified).
 
 The 10 AI forecasts for 2027, each with the signal that proves it and the date to check, are in
-[Placar 2027](https://github.com/inematds/placar-ia-2027) (in Portuguese).
+[Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027) (in Portuguese).

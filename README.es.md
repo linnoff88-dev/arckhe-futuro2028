@@ -1,6 +1,6 @@
 # Escada 2028
 
-[![Escada 2028](guia/assets/banner-es.jpg)](https://inematds.github.io/futuro2028/guia/es/)
+[![Escada 2028](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quieres llegar a 2028 del lado de quienes dirigen la IA, no de quienes fueron re
 
 ## 📖 Guía
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/futuro2028/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-futuro2028/guia/es/**
 
 🎬 Video: https://www.youtube.com/shorts/uGqQoUf0fu4
 
@@ -19,7 +19,7 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/futuro2028/
 Abre Claude, ChatGPT o Gemini (sitio web o aplicación), en una conversación nueva, y pega:
 
 ```
-Lee Escada 2028: https://github.com/inematds/futuro2028/blob/main/ESCADA.es.md
+Lee Escada 2028: https://github.com/linnoff88-dev/arckhe-futuro2028/blob/main/ESCADA.es.md
 Son los 5 escalones de la automatización (AL1 manual, AL2 asistido, AL3 la IA hace y yo apruebo, AL4 yo solo reviso, AL5 la IA se encarga y me llama).
 
 1. Antes que nada, pregúntame a qué me dedico y cuáles son las 10 tareas que más tiempo me toman en la semana, con las horas de cada una.
@@ -33,13 +33,13 @@ Responde en español.
 
 Si tu IA no abre enlaces, abre [ESCADA.es.md](ESCADA.es.md), copia el texto y pégalo en la conversación junto con el pedido.
 
-**¿Solo quieres entender, sin hacer nada?** Lee los cinco escalones en la [guía](https://inematds.github.io/futuro2028/guia/es/).
-**¿Dónde se descarga?** No hay nada que instalar: el kit es el texto de los escalones. El repositorio es https://github.com/inematds/futuro2028.
+**¿Solo quieres entender, sin hacer nada?** Lee los cinco escalones en la [guía](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/es/).
+**¿Dónde se descarga?** No hay nada que instalar: el kit es el texto de los escalones. El repositorio es https://github.com/linnoff88-dev/arckhe-futuro2028.
 
 ## Combina con
 
-- [Relógio 2027](https://github.com/inematds/relogio-2027/blob/main/README.es.md): mide tu escalera en horas por semana, con script y proyección hasta el escalón 5. Allí los escalones 3 y 4 se llaman "la IA colabora" y "la IA lidera y tú revisas".
-- [Placar 2027](https://github.com/inematds/placar-ia-2027/blob/main/README.es.md): las 10 predicciones de IA para 2027, con la señal y la fecha para verificar cada una.
+- [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027/blob/main/README.es.md): mide tu escalera en horas por semana, con script y proyección hasta el escalón 5. Allí los escalones 3 y 4 se llaman "la IA colabora" y "la IA lidera y tú revisas".
+- [Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027/blob/main/README.es.md): las 10 predicciones de IA para 2027, con la señal y la fecha para verificar cada una.
 
 ---
 
@@ -69,12 +69,12 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`
 2. 🧠 Se verifican los hechos y solo ellos entran en la locución, en la pantalla y en la guía (`ESCADA.md`).
 3. ⚙️ `arte/gera-escada.sh pt arte/escada-pt-916.png 9:16` (y `16:9` en pt/en/es) rehace el banner de la escalera; la imagen se revisa a ojo antes de usarla.
 4. ⚙️ `arte/gera-fotos.sh` y el `gerar-banner.sh` de la skill de la guía generan las fotos y los banners de la guía.
-5. 🧠 La guía se escribe en PT; 🤖 `inema-traduz` hace las versiones `guia/en/` y `guia/es/` y los README.
+5. 🧠 La guía se escribe en PT; 🤖 `arckhe-traduz` hace las versiones `guia/en/` y `guia/es/` y los README.
 6. 🤖 Un revisor independiente lee la guía como alguien sin conocimientos del tema; la nota queda en `revisor-nota.py`.
-7. 🧠 `git push` (autor inematds); ⚙️ GitHub Actions publica Pages.
-8. 🧠 La skill `atualiza-portal` pone la tarjeta en inema.club (PT, EN, ES).
+7. 🧠 `git push` (autor linnoff88-dev); ⚙️ GitHub Actions publica Pages.
+8. 🧠 La skill `atualiza-portal` pone la tarjeta en https://linnoff88-dev.github.io/arckhe-futuro2028 (PT, EN, ES).
 9. ⚙️ Los Shorts salen por la fila de x3 (`yt-pub-x3 enviar … --canal livesN`); 🤖 cuando se publica uno, el enlace entra en la sección Videos de la guía.
 
 ## Licencia
 
-MIT. Gratis en [inema.club](https://inema.club), directo en internet.
+MIT. Gratis en [https://linnoff88-dev.github.io/arckhe-futuro2028](https://linnoff88-dev.github.io/arckhe-futuro2028), directo en internet.
