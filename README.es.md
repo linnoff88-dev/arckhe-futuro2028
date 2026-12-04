@@ -1,6 +1,6 @@
 # Escada 2028
 
-[![Escada 2028](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/es/)
+[![Escada 2028](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -38,8 +38,8 @@ Si tu IA no abre enlaces, abre [ESCADA.es.md](ESCADA.es.md), copia el texto y p�
 
 ## Combina con
 
-- [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027/blob/main/README.es.md): mide tu escalera en horas por semana, con script y proyección hasta el escalón 5. Allí los escalones 3 y 4 se llaman "la IA colabora" y "la IA lidera y tú revisas".
-- [Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027/blob/main/README.es.md): las 10 predicciones de IA para 2027, con la señal y la fecha para verificar cada una.
+- [Relógio 2027](https://github.com/linnoff88-dev/arckhe-relogio-2027//blob/main/README.es.md): mide tu escalera en horas por semana, con script y proyección hasta el escalón 5. Allí los escalones 3 y 4 se llaman "la IA colabora" y "la IA lidera y tú revisas".
+- [Placar 2027](https://github.com/linnoff88-dev/arckhe-placar-ia-2027//blob/main/README.es.md): las 10 predicciones de IA para 2027, con la señal y la fecha para verificar cada una.
 
 ---
 

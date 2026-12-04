@@ -1,6 +1,6 @@
 # 2028 Ladder (Escada 2028)
 
-[![Escada 2028](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/en/)
+[![Escada 2028](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/)](https://linnoff88-dev.github.io/arckhe-futuro2028/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -38,8 +38,8 @@ If your AI doesn't open links, open [ESCADA.en.md](ESCADA.en.md), copy the text 
 
 ## Goes well with
 
-- [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027/blob/main/README.en.md): measures your ladder in hours per week, with a script and a projection up to step 5. There, steps 3 and 4 are called "AI collaborates" and "AI leads and you review".
-- [Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027/blob/main/README.en.md): the 10 AI predictions for 2027, with the signal to watch and the date to check each one.
+- [Relógio 2027](https://github.com/linnoff88-dev/arckhe-relogio-2027//blob/main/README.en.md): measures your ladder in hours per week, with a script and a projection up to step 5. There, steps 3 and 4 are called "AI collaborates" and "AI leads and you review".
+- [Placar 2027](https://github.com/linnoff88-dev/arckhe-placar-ia-2027//blob/main/README.en.md): the 10 AI predictions for 2027, with the signal to watch and the date to check each one.
 
 ---
 

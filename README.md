@@ -37,8 +37,8 @@ Se a sua IA não abrir links, abra o [ESCADA.md](ESCADA.md), copie o texto e col
 
 ## Combina com
 
-- [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027): mede a sua escada em horas por semana, com script e projeção até o degrau 5. Lá os degraus 3 e 4 se chamam "a IA colabora" e "a IA lidera e você revisa".
-- [Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027): as 10 previsões de IA para 2027, com o sinal e a data de conferir cada uma.
+- [Relógio 2027](https://github.com/linnoff88-dev/arckhe-relogio-2027): mede a sua escada em horas por semana, com script e projeção até o degrau 5. Lá os degraus 3 e 4 se chamam "a IA colabora" e "a IA lidera e você revisa".
+- [Placar 2027](https://github.com/linnoff88-dev/arckhe-placar-ia-2027): as 10 previsões de IA para 2027, com o sinal e a data de conferir cada uma.
 
 ---
 

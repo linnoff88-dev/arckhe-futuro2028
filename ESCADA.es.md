@@ -19,7 +19,7 @@ en cuál está una tarea y qué hacer para subir un escalón. "AL" viene de *aut
 Cómo reconocer el escalón de una tarea: pregunta **quién empieza** (tú o la IA), **quién hace la mayor parte**
 (tú o la IA) y **cuándo entras tú** (en cada paso, solo para aprobar, solo para revisar, o solo si ella te llama).
 
-En [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027) (en portugués) los mismos cinco escalones tienen nombres parecidos
+En [Relógio 2027](https://github.com/linnoff88-dev/arckhe-relogio-2027) (en portugués) los mismos cinco escalones tienen nombres parecidos
 (AL3 "la IA colabora", AL4 "la IA lidera y tú revisas", AL5 "totalmente automático"). Allí mides tu escalera
 en horas por semana, con un script.
 
@@ -54,4 +54,4 @@ en horas por semana, con un script.
   de AI Futures Project del 10/11/2026, tal como se usan en Relógio 2027; no se verificaron de forma independiente).
 
 Las 10 previsiones de IA para 2027, cada una con la señal que la prueba y la fecha para revisarla, están en
-[Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027) (en portugués).
+[Placar 2027](https://github.com/linnoff88-dev/arckhe-placar-ia-2027) (en portugués).

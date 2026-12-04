@@ -19,7 +19,7 @@ em qual deles uma tarefa está e o que fazer para subir um degrau. "AL" vem de *
 Como reconhecer o degrau de uma tarefa: pergunte **quem começa** (você ou a IA), **quem faz a maior parte**
 (você ou a IA) e **quando você entra** (em todo passo, só para aprovar, só para conferir, ou só se ela chamar).
 
-No [Relógio 2027](https://github.com/linnoff88-dev/relogio-2027) os mesmos cinco degraus têm nomes parecidos
+No [Relógio 2027](https://github.com/linnoff88-dev/arckhe-relogio-2027) os mesmos cinco degraus têm nomes parecidos
 (AL3 "a IA colabora", AL4 "a IA lidera e você revisa", AL5 "totalmente automático"). Lá você mede a sua escada
 em horas por semana, com um script.
 
@@ -54,4 +54,4 @@ em horas por semana, com um script.
   do AI Futures Project de 10/11/2026, como usados no Relógio 2027; não foram conferidos de forma independente).
 
 As 10 previsões de IA para 2027, cada uma com o sinal que prova e a data de conferir, estão no
-[Placar 2027](https://github.com/linnoff88-dev/placar-ia-2027).
+[Placar 2027](https://github.com/linnoff88-dev/arckhe-placar-ia-2027).
