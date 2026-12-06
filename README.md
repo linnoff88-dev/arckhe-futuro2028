@@ -71,9 +71,9 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p`
 5. 🧠 O guia é escrito em PT; 🤖 `arckhe-traduz` faz as versões `guia/en/` e `guia/es/` e os READMEs.
 6. 🤖 Um revisor independente lê o guia como leigo; a nota fica no `revisor-nota.py`.
 7. 🧠 `git push` (autor linnoff88-dev); ⚙️ o GitHub Actions publica o Pages.
-8. 🧠 A skill `atualiza-portal` põe o card no https://linnoff88-dev.github.io/arckhe-futuro2028 (PT, EN, ES).
+8. 🧠 A skill `atualiza-portal` põe o card no https://linnoff88-dev.github.io/arckhe-futuro2028/ (PT, EN, ES).
 9. ⚙️ Os Shorts vão pela fila do x3 (`yt-pub-x3 enviar … --canal livesN`); 🤖 quando um sai, o link entra na seção Vídeos do guia.
 
 ## Licença
 
-MIT. Grátis no [https://linnoff88-dev.github.io/arckhe-futuro2028](https://linnoff88-dev.github.io/arckhe-futuro2028), direto na internet.
+MIT. Grátis no [https://linnoff88-dev.github.io/arckhe-futuro2028/](https://linnoff88-dev.github.io/arckhe-futuro2028/), direto na internet.
