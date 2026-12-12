@@ -19,7 +19,7 @@ prompt="Use sua ferramenta de geração de imagem (image_gen) para criar UMA ima
 Uma única ideia, legível em 1 segundo: uma escadaria de CINCO degraus grandes de concreto escuro, com a borda de cada degrau acesa por uma linha de luz (de baixo para cima: vermelho, laranja, amarelo, verde, ciano). Uma pessoa comum, de costas, de jeans e camiseta (não executiva), começando a subir o primeiro degrau. No alto, uma porta de luz branca e o número \"2028\" em néon azul, só isso. Lá embaixo, ao fundo, bem discreta, uma multidão escura e desfocada parada.
 $F
 Texto EXATO, gravado direto na face frontal de cada degrau, letras brancas sem serifa extra-negrito, rótulo grande e linha menor embaixo, sem placa, sem caixa, sem moldura, sem ícone. De baixo para cima: $T. Nenhum outro texto além desses e de \"2028\".
-Fotografia carckhetográfica hiper-realista, fundo escuro e limpo, luz neutra, sem tom âmbar ou sépia. Sem robôs, sem portal dourado, sem cidade, sem placas, sem faixa, sem selo, sem logotipo, sem marca d'água.
+Fotografia cinematográfica hiper-realista, fundo escuro e limpo, luz neutra, sem tom âmbar ou sépia. Sem robôs, sem portal dourado, sem cidade, sem placas, sem faixa, sem selo, sem logotipo, sem marca d'água.
 Ao terminar, responda só com o caminho do arquivo e o tamanho em pixels."
 (cd $d && timeout 900 codex exec --skip-git-repo-check --dangerously-bypass-approvals-and-sandbox "$prompt" < /dev/null > $d.log 2>&1)
 if [ -s $d/arte.png ]; then cp $d/arte.png "$OUT"; echo "OK $OUT"; else echo "FALHOU: $(tail -c 300 $d.log)"; exit 1; fi
@@ -39,7 +39,7 @@ exit 0
 # [ "$FMT" = "16:9" ] && F="Horizontal 16:9 (1920x1080): escada ao centro-direita, placas e textos legíveis." || F="Vertical 9:16 (1080x1920), pensado para tela cheia de celular."
 # d=$(mktemp -d)
 # prompt="Use sua ferramenta de geração de imagem (image_gen) para criar UMA imagem e salve como arte.png neste diretório. Não crie nem edite nenhum outro arquivo.
-# Refaça, com qualidade muito maior, a VISÃO da imagem anexada: uma avenida-escada de néon com cinco degraus coloridos (vermelho, laranja, amarelo, verde, ciano) subindo até um portal dourado 2027 e uma cidade 2028; à esquerda, multidão desanimada atrás de uma grade (quem ficou para trás); à direita, profissionais com mochilas de IA iluminadas subindo. Fotografia carckhetográfica hiper-realista, rostos realistas, robôs humanoides realistas, contraste forte, nada de cartoon.
+# Refaça, com qualidade muito maior, a VISÃO da imagem anexada: uma avenida-escada de néon com cinco degraus coloridos (vermelho, laranja, amarelo, verde, ciano) subindo até um portal dourado 2027 e uma cidade 2028; à esquerda, multidão desanimada atrás de uma grade (quem ficou para trás); à direita, profissionais com mochilas de IA iluminadas subindo. Fotografia cinematográfica hiper-realista, rostos realistas, robôs humanoides realistas, contraste forte, nada de cartoon.
 # Os degraus são o centro: GRANDES, cada um com um ícone simples (pessoa, laptop, braço robótico, lupa, cérebro) e o texto bem legível no celular.
 # $F
 # Texto desenhado na imagem, grafado EXATAMENTE como abaixo, fonte sans-serif extra-negrito, branco com contorno escuro; nenhum outro texto, sem logotipos nem marca d'água:
